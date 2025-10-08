@@ -39,8 +39,8 @@ Sekarang disini akan mempelajari List, Table dan Form.
     - Buat file baru `lab3_form.html` dan masukkan struktur HTML dasar:
     ![alt text](gambar/10.png)
 
-7. **Tambahkan table**
-    - Tambahkan table sederhana di bagian `<body>`:
+7. **Tambahkan code**
+    - Tambahkan di bagian `<body>`:
     ![alt text](gambar/11.png)
 
 8. **Tambahin style untuk form**
